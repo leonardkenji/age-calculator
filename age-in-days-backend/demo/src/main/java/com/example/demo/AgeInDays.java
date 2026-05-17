@@ -12,7 +12,7 @@ public class AgeInDays {
     days += day;
     return days;
   }
-
+//calculate the number of days, months and years
   public static int ageInDays(int day, int month, int year) {
     LocalDate today = LocalDate.now();
     int todayDays = dateToDays(today.getDayOfMonth(), today.getMonthValue(), today.getYear());
